@@ -1,0 +1,11 @@
+{
+  "version": "0.4.0",
+  "notes": [
+    "Primeira versão do Leme Vivo com instalador de um clique",
+    "Telas Preparar, Ao vivo e Resultado no tema escuro",
+    "Especialista que acompanha a conversa e análise no Resultado",
+    "Aviso de atualização com o que muda — você decide se atualiza"
+  ],
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.0/Instalar-Leme-Vivo-0.4.0.exe",
+  "mandatory": false
+}
