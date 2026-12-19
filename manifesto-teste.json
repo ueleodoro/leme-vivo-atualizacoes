@@ -1,0 +1,10 @@
+{
+  "version": "0.4.1",
+  "notes": [
+    "Versão de teste do canal de atualizações (não é lançamento)",
+    "Se você está vendo este aviso, o banner e o changelog funcionam",
+    "Atualizar agora baixa o instalador 0.4.0 só para validar o fluxo"
+  ],
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.0/Instalar-Leme-Vivo-0.4.0.exe",
+  "mandatory": false
+}
