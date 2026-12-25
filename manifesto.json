@@ -1,11 +1,9 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "notes": [
-    "Atualização de teste do canal de atualizações",
-    "Canal oficial e conferência do arquivo reforçados",
-    "Se você está vendo este aviso, o banner e o changelog funcionam"
+    "Enviar análise para Carteira"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.2/Instalar-Leme-Vivo-0.4.2.exe",
-  "sha256": "0c8b6bd038110e6688809e410a8e1dd365419b34905e0731c558af629a4b1a65",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.3/Instalar-Leme-Vivo-0.4.3.exe",
+  "sha256": "61bfcd5a6b1a47eef0cfa5d19ff74ebdc5b3ff7e44bbe9e08a0f02176562b9f8",
   "mandatory": false
 }
