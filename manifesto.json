@@ -1,10 +1,10 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "notes": [
-    "Controles no rodapé",
-    "Diagnóstico de erro da Carteira"
+    "Cabeçalho compacto",
+    "Rodapé compacto"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.4/Instalar-Leme-Vivo-0.4.4.exe",
-  "sha256": "fc2143ff02cbaed3bdbe818efc23fc392b0e86e3efce7a847bb72eebfe68a0b9",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.5/Instalar-Leme-Vivo-0.4.5.exe",
+  "sha256": "ef1b29e6640fc095205ec859d19256efc2a445545c9e43652da17c873c19d7fb",
   "mandatory": false
 }
