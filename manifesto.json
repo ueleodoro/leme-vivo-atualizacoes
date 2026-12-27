@@ -1,9 +1,10 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "notes": [
-    "Enviar análise para Carteira"
+    "Controles no rodapé",
+    "Diagnóstico de erro da Carteira"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.3/Instalar-Leme-Vivo-0.4.3.exe",
-  "sha256": "61bfcd5a6b1a47eef0cfa5d19ff74ebdc5b3ff7e44bbe9e08a0f02176562b9f8",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.4/Instalar-Leme-Vivo-0.4.4.exe",
+  "sha256": "fc2143ff02cbaed3bdbe818efc23fc392b0e86e3efce7a847bb72eebfe68a0b9",
   "mandatory": false
 }
