@@ -1,10 +1,10 @@
 {
-  "version": "0.4.6",
+  "version": "0.4.7",
   "notes": [
-    "Cabecalho limpo: Preparar, Ao vivo e Resultado em linha simples",
-    "Layout compacto fiel ao aprovado, mais espaco para a conversa"
+    "Cada missão com seu objetivo: vender, comprar, negociar, atender, entrevistar, aula e registrar",
+    "Objetivo editável, restaurar padrão e criar sua própria missão"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.6/Instalar-Leme-Vivo-0.4.6.exe",
-  "sha256": "20b143262ede8cc1516c33e8f41154100e76c992be630b25993ae50b79c582d1",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.7/Instalar-Leme-Vivo-0.4.7.exe",
+  "sha256": "f71584ce1d900e2aa9332b39a0371f52be855835f3b1673a533d3d025313588e",
   "mandatory": false
 }
