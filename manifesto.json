@@ -1,10 +1,10 @@
 {
-  "version": "0.4.5",
+  "version": "0.4.6",
   "notes": [
-    "Cabeçalho compacto",
-    "Rodapé compacto"
+    "Cabecalho limpo: Preparar, Ao vivo e Resultado em linha simples",
+    "Layout compacto fiel ao aprovado, mais espaco para a conversa"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.5/Instalar-Leme-Vivo-0.4.5.exe",
-  "sha256": "ef1b29e6640fc095205ec859d19256efc2a445545c9e43652da17c873c19d7fb",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.6/Instalar-Leme-Vivo-0.4.6.exe",
+  "sha256": "20b143262ede8cc1516c33e8f41154100e76c992be630b25993ae50b79c582d1",
   "mandatory": false
 }
