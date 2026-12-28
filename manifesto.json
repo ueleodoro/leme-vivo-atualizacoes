@@ -1,11 +1,10 @@
 {
-  "version": "0.4.10",
+  "version": "0.4.11",
   "notes": [
-    "Correção: sugestão marcada como usada/ignorada não fecha mais o aplicativo",
-    "Registro de reunião antigo ou com campo inválido é reparado sem perder o histórico",
-    "Dica visível no Ao vivo: Ctrl+Shift+H oculta as sugestões"
+    "Novo botão no rodapé: Oculto da tela compartilhada, ligado por padrão",
+    "Desligue o botão para o painel aparecer em print e no compartilhamento, por exemplo para pedir suporte"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.10/Instalar-Leme-Vivo-0.4.10.exe",
-  "sha256": "77546d578e150937a205ae00cedcd0029ecbf6bff06577c44afc6dd08831cbb4",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.11/Instalar-Leme-Vivo-0.4.11.exe",
+  "sha256": "30c16f1dde9203f55270f1acbb1d45169c1c7f98be923d0982678253542fab6a",
   "mandatory": false
 }
