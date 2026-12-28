@@ -1,10 +1,12 @@
 {
-  "version": "0.4.8",
+  "version": "0.4.9",
   "notes": [
-    "Cards de missão maiores e legíveis em 2 colunas",
-    "Nome e objetivo fáceis de ler na tela Preparar"
+    "Sugestões ao vivo agora ficam fixas embaixo do painel, uma por vez, sem trocar no meio da leitura",
+    "Fila de pontinhos para as próximas sugestões; clique no cartão marca usada e avança",
+    "Durante a conversa, o painel fica fora do compartilhamento de tela",
+    "Relatório de aprendizado no Resultado, com o que foi sugerido e usado"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.8/Instalar-Leme-Vivo-0.4.8.exe",
-  "sha256": "445f068647eec81b25a9a11a69951cb8a4c3d44ea56dc179b09dbc6da951f4e4",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.9/Instalar-Leme-Vivo-0.4.9.exe",
+  "sha256": "0fedb9ad4a8278926ef8796675315d9853d4a0346028d2ecdc1a0158b5ccb298",
   "mandatory": false
 }
