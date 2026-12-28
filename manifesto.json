@@ -1,12 +1,11 @@
 {
-  "version": "0.4.9",
+  "version": "0.4.10",
   "notes": [
-    "Sugestões ao vivo agora ficam fixas embaixo do painel, uma por vez, sem trocar no meio da leitura",
-    "Fila de pontinhos para as próximas sugestões; clique no cartão marca usada e avança",
-    "Durante a conversa, o painel fica fora do compartilhamento de tela",
-    "Relatório de aprendizado no Resultado, com o que foi sugerido e usado"
+    "Correção: sugestão marcada como usada/ignorada não fecha mais o aplicativo",
+    "Registro de reunião antigo ou com campo inválido é reparado sem perder o histórico",
+    "Dica visível no Ao vivo: Ctrl+Shift+H oculta as sugestões"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.9/Instalar-Leme-Vivo-0.4.9.exe",
-  "sha256": "0fedb9ad4a8278926ef8796675315d9853d4a0346028d2ecdc1a0158b5ccb298",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.10/Instalar-Leme-Vivo-0.4.10.exe",
+  "sha256": "77546d578e150937a205ae00cedcd0029ecbf6bff06577c44afc6dd08831cbb4",
   "mandatory": false
 }
