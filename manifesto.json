@@ -1,10 +1,12 @@
 {
-  "version": "0.4.11",
+  "version": "0.4.12",
   "notes": [
-    "Novo botão no rodapé: Oculto da tela compartilhada, ligado por padrão",
-    "Desligue o botão para o painel aparecer em print e no compartilhamento, por exemplo para pedir suporte"
+    "Orientações agora em janela flutuante livre: arraste para onde seu olhar já está",
+    "Redimensione pelas bordas e ajuste a fonte com A- e A+",
+    "Posição, tamanho e fonte ficam salvos para as próximas reuniões",
+    "A janela nasce oculta de print e compartilhamento, controlada pelo botão do olho"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.11/Instalar-Leme-Vivo-0.4.11.exe",
-  "sha256": "30c16f1dde9203f55270f1acbb1d45169c1c7f98be923d0982678253542fab6a",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.12/Instalar-Leme-Vivo-0.4.12.exe",
+  "sha256": "026cb8a7a8ad5a213a589d3ad686e8e02d1180720276616395605ff779609cb7",
   "mandatory": false
 }
