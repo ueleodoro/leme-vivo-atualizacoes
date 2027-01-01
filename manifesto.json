@@ -1,12 +1,11 @@
 {
-  "version": "0.4.12",
+  "version": "0.4.13",
   "notes": [
-    "Orientações agora em janela flutuante livre: arraste para onde seu olhar já está",
-    "Redimensione pelas bordas e ajuste a fonte com A- e A+",
-    "Posição, tamanho e fonte ficam salvos para as próximas reuniões",
-    "A janela nasce oculta de print e compartilhamento, controlada pelo botão do olho"
+    "IA incluída do Leme Vivo via Carteira, sem chave sua",
+    "Chave de conexão lv_ em Configurações",
+    "Duração da reunião enviada para a ficha"
   ],
-  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.12/Instalar-Leme-Vivo-0.4.12.exe",
-  "sha256": "026cb8a7a8ad5a213a589d3ad686e8e02d1180720276616395605ff779609cb7",
+  "downloadUrl": "https://github.com/ueleodoro/leme-vivo-atualizacoes/releases/download/v0.4.13/Instalar-Leme-Vivo-0.4.13.exe",
+  "sha256": "8fdd181f60b35bd8d848a11f6abe5712a32d73055cfb0342a5d8dde78577ce4f",
   "mandatory": false
 }
